@@ -7,6 +7,7 @@ export default withNativeFederation({
 
   exposes: {
     './Component': './projects/insurance-mfe/src/app/app.ts',
+    './Routes': './projects/insurance-mfe/src/app/app.routes.ts'
   },
 
   shared: {

@@ -7,6 +7,7 @@ export default withNativeFederation({
 
   exposes: {
     './Component': './projects/loan-mfe/src/app/app.ts',
+    './Routes'   : './projects/loan-mfe/src/app/app.routes.ts'
   },
 
   shared: {
